@@ -1,0 +1,56 @@
+<?xml version = "1.0" ?>
+<?xml:stylesheet type="text/xsl" href="kostos.xsl"?>
+<!DOCTYPE GRID [
+  <!ELEMENT GRID (BANDS, COLUMNS, ROWS*)>
+  <!ATTLIST GRID ExportVersion CDATA #REQUIRED>
+  <!ELEMENT BANDS (BAND*)>
+  <!ELEMENT BAND EMPTY>
+  <!ATTLIST BAND Index CDATA #REQUIRED>
+  <!ATTLIST BAND Caption CDATA #IMPLIED>
+  <!ELEMENT COLUMNS (COLUMN*)>
+  <!ELEMENT COLUMN EMPTY>
+  <!ATTLIST COLUMN Name CDATA #REQUIRED>
+  <!ATTLIST COLUMN Caption CDATA #IMPLIED>
+  <!ATTLIST COLUMN Index CDATA #REQUIRED>
+  <!ATTLIST COLUMN BandIndex CDATA #REQUIRED>
+  <!ATTLIST COLUMN RowIndex CDATA #REQUIRED>
+  <!ATTLIST COLUMN ColIndex CDATA #REQUIRED>
+  <!ATTLIST COLUMN Width CDATA #IMPLIED>
+  <!ELEMENT GROUP (GROUP*, ROW*)>
+  <!ATTLIST GROUP GroupText CDATA #IMPLIED>
+  <!ELEMENT ROWS (ROW*)>
+  <!ELEMENT ROW EMPTY>
+  <!ATTLIST ROW grdColABBR CDATA #IMPLIED>
+  <!ATTLIST ROW grdColNAME CDATA #IMPLIED>
+  <!ATTLIST ROW grdColGROSSPRICE CDATA #IMPLIED>
+  <!ATTLIST ROW grdColMeuIdBasicDescr CDATA #IMPLIED>
+  <!ATTLIST ROW grdColIncIdGross CDATA #IMPLIED>
+  <!ATTLIST ROW grdColIncIdRetail CDATA #IMPLIED>
+  <!ATTLIST ROW grdColExpIdPurchases CDATA #IMPLIED>
+  <!ATTLIST ROW grdColBAL CDATA #IMPLIED>
+  <!ATTLIST ROW grdColSuaName CDATA #IMPLIED>
+  <!ATTLIST ROW grdColRemarks CDATA #IMPLIED>
+  <!ATTLIST ROW grdColMayTransact CDATA #IMPLIED>
+]>
+<GRID ExportVersion="1.0">
+  <BANDS>
+    <BAND Index="0" Caption=""></BAND>
+  </BANDS>
+  <COLUMNS>
+    <COLUMN Name="grdColABBR" Caption="&#202;&#249;&#228;&#233;&#234;&#252;&#242;" Index="2" BandIndex="0" RowIndex="0" ColIndex="0" Width="120"></COLUMN>
+    <COLUMN Name="grdColNAME" Caption="&#208;&#229;&#241;&#233;&#227;&#241;&#225;&#246;&#222;" Index="3" BandIndex="0" RowIndex="0" ColIndex="1" Width="224"></COLUMN>
+    <COLUMN Name="grdColGROSSPRICE" Caption="&#215;&#239;&#237;.&#212;&#233;&#236;&#222;" Index="4" BandIndex="0" RowIndex="0" ColIndex="2" Width="61"></COLUMN>
+    <COLUMN Name="grdColMeuIdBasicDescr" Caption="&#204;&#239;&#237;&#220;&#228;&#225; &#204;&#221;&#244;&#241;&#231;&#243;&#231;&#242;" Index="54" BandIndex="0" RowIndex="0" ColIndex="3" Width="103"></COLUMN>
+    <COLUMN Name="grdColIncIdGross" Caption="&#203;&#239;&#227;&#225;&#241;&#233;&#225;&#243;&#236;&#252;&#242; &#208;&#249;&#235;&#222;&#243;&#229;&#249;&#237; &#215;&#239;&#237;&#228;&#241;&#233;&#234;&#222;&#242;" Index="55" BandIndex="0" RowIndex="0" ColIndex="4" Width="111"></COLUMN>
+    <COLUMN Name="grdColIncIdRetail" Caption="&#203;&#239;&#227;&#225;&#241;&#233;&#225;&#243;&#236;&#252;&#242; &#208;&#249;&#235;&#222;&#243;&#229;&#249;&#237; &#203;&#233;&#225;&#237;&#233;&#234;&#222;&#242;" Index="56" BandIndex="0" RowIndex="0" ColIndex="5" Width="132"></COLUMN>
+    <COLUMN Name="grdColExpIdPurchases" Caption="&#203;&#239;&#227;&#225;&#241;&#233;&#225;&#243;&#236;&#252;&#242; &#193;&#227;&#239;&#241;&#254;&#237;" Index="57" BandIndex="0" RowIndex="0" ColIndex="6" Width="64"></COLUMN>
+    <COLUMN Name="grdColBAL" Caption="&#213;&#240;&#252;&#235;&#239;&#233;&#240;&#239;" Index="58" BandIndex="0" RowIndex="0" ColIndex="7" Width="50"></COLUMN>
+    <COLUMN Name="grdColSuaName" Caption="&#188;&#237;&#239;&#236;&#225; &#194;&#225;&#243;&#233;&#234;&#239;&#253; &#208;&#241;&#239;&#236;&#231;&#232;&#229;&#245;&#244;&#222;" Index="59" BandIndex="0" RowIndex="0" ColIndex="8" Width="158"></COLUMN>
+    <COLUMN Name="grdColRemarks" Caption="&#208;&#225;&#241;&#225;&#244;&#231;&#241;&#222;&#243;&#229;&#233;&#242;" Index="60" BandIndex="0" RowIndex="0" ColIndex="9" Width="363"></COLUMN>
+    <COLUMN Name="grdColMayTransact" Caption="&#197;&#240;&#233;&#244;&#241;&#221;&#240;&#229;&#244;&#225;&#233; &#237;&#225; &#234;&#233;&#237;&#231;&#232;&#229;&#223;" Index="62" BandIndex="0" RowIndex="0" ColIndex="10" Width="152"></COLUMN>
+  </COLUMNS>
+  <ROWS>
+    <ROW grdColABBR="1000060" grdColNAME="&#202;&#203;&#197;&#214;&#212;&#199;&#211; &#193;&#203;&#213;&#211;&#201;&#196;&#193;&#211; 1000060" grdColGROSSPRICE="0,000" grdColMeuIdBasicDescr="&#212;&#229;&#236;&#225;&#247;&#233;&#225;" grdColIncIdGross="70.00.24" grdColIncIdRetail="70.00.24" grdColExpIdPurchases="20.00.24" grdColBAL="0,00" grdColSuaName="TREM S R L" grdColRemarks="25/5/10  &#202;&#207;/8,39  &#197;&#213;/1,03" grdColMayTransact="0"></ROW>
+    <ROW grdColABBR="1883" grdColNAME="&#204;&#193;&#205;&#212;&#193;&#209;&#207;&#202;&#203;&#197;&#201;&#196;&#207; &#205;&#239;2" grdColGROSSPRICE="0,000" grdColMeuIdBasicDescr="&#212;&#229;&#236;&#225;&#247;&#233;&#225;" grdColIncIdGross="70.00.24" grdColIncIdRetail="70.00.24" grdColExpIdPurchases="20.00.24" grdColBAL="0,00" grdColSuaName="" grdColRemarks="&#202;&#207;/&#211;&#207;&#213;&#204;&#193;&#209;   1,36&#197;    *293   4/7/05" grdColMayTransact="0"></ROW>
+  </ROWS>
+</GRID>

@@ -1,0 +1,16 @@
+<?php
+
+$filename = time()."tim-upload.txt";
+$myfile = fopen($filename, "w") or die("Unable to open file!");
+
+
+$txt = "---";
+fwrite($myfile, $txt);
+
+
+fclose($myfile);
+
+
+print $filename
+
+?>
